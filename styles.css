@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 60px; 
+    background-color: #141414;
+}
+footer {
+    position: absolute; 
+    bottom: 0;
+    width: 100%; 
+    text-align: center;     
+    padding: 20px 0;       
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 10px;      
+    
+
+   
+}
+h1 {
+    color: rgba(255, 255, 255, 0.7); 
+     text-shadow: 1px 1px 2px black;
+     margin-left: 30px;
+     font-size: 40px;
+    }
+h2 {
+    color: rgba(255, 255, 255, 0.7); 
+     text-shadow: 1px 1px 2px black; 
+    margin-bottom: 20px; 
+    margin-left: 30px;
+    font-size: 50px;
+}
+h3 {
+    color: rgba(255, 255, 255, 0.7); 
+     text-shadow: 1px 1px 2px black; 
+    margin-left: 30px;
+    font-size: 30px;
+}
+
+p{
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+}
+footer {
+        margin-top: 40px;
+        text-align: center;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.7);
+        color: #333;
+        font-size: 15px;
+    }
+
+.navbar {
+         
+            position: absolute; 
+            top: 0;
+            left: 0;
+            width: 100%;
+            
+            display: flex;           
+            justify-content: center;   
+            align-items: center;      
+            
+            padding: 30px 0;        
+            gap: 50px;                
+            z-index: 10;              
+        }
+
+        /* 메뉴 링크 스타일 */
+        .navbar a {
+            color: rgba(255, 255, 255, 0.7); 
+            text-decoration: none;   
+            font-size: 1.2rem;       
+            font-weight: bold;
+            transition: color 0.3s;   
+        }
+
+        .navbar a:hover {
+            color: #fff;   
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); 
+        }
+
+
+.container {
+    padding: 20px;
+}
+
+.movie-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+}
+
+.movie-item {
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 10px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.movie-item:hover {
+    transform: translateY(-5px);
+}
+
+.movie-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 1px;
+}
+
+.movie-item a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
